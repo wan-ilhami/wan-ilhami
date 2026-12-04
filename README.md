@@ -1,25 +1,24 @@
 <div align="center" width="50%"> 
-  <img src="https://github.com/wan-ilhami/wan-ilhami/blob/master/dev-working_rounded.gif?raw=true" alt="Workspace" width="50%"/>  
+  <img src="./dev-working_rounded.gif" alt="Workspace" width="50%"/>  
 
-  ![Profile Views](https://komarev.com/ghpvc/?username=wan-ilhami&style=flat&color=orange&label=PROFILE+VIEWS)
   [![LinkedIn Badge](https://img.shields.io/badge/Wan%20Ilhami-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/wan-ilhami-43515a184/)
 </div>
 
 ---
 
-# 🚀 Projects
+## 🚀 Projects
 
 <!-- projects:start -->
-- **inviteje** — [inviteje.vercel.app](https://inviteje.vercel.app) · [source](https://github.com/wan-ilhami/inviteje-public)
-- **resumeje** — [www.resumeje.my](https://www.resumeje.my) · [source](https://github.com/wan-ilhami/resumeje-public)
-- **portfolio** — [www.wanilhamis.my](https://www.wanilhamis.my)
-- **travelje** — [travelje.vercel.app](https://travelje.vercel.app) · [source](https://github.com/wan-ilhami/travelje-public)
+- **inviteje** — Wedding and event invitations with RSVP and photos. [inviteje.vercel.app](https://inviteje.vercel.app) · [source](https://github.com/wan-ilhami/inviteje-public)
+- **resumeje** — Resume builder with AI cover letters. [www.resumeje.my](https://www.resumeje.my) · [source](https://github.com/wan-ilhami/resumeje-public)
+- **portfolio** — Personal portfolio, blog and guestbook. [www.wanilhamis.my](https://www.wanilhamis.my)
+- **travelje** — Trip planner. [travelje.vercel.app](https://travelje.vercel.app) · [source](https://github.com/wan-ilhami/travelje-public)
 <!-- projects:end -->
 
 ---
 
-# 💫 About Me
-- 🚀 Building: a set of small web products, live below.<br>
+## 💫 About Me
+- 🚀 Building: a set of small web products, live above.<br>
 - 🤝 Open to: **Collaborating on fun web projects, creative ideas, or open-source adventures.**<br>
 - 🌱 Currently diving deeper into **React.js**, **Next.js**, and **AWS**.<br>
 - 🎨 Fun fact: I can spend hours tweaking a single UI pixel… just to make it *feel* right 😄
@@ -79,17 +78,6 @@
 </tr>
 </table>
 
-```dart
-// tools_I_use organized
-class About extends Me { 
-  const myTools = {  
-    "Frontend" : { "React", "Next.js", "Tailwind CSS" },
-    "Backend"  : { "Node.js", "Express", "MongoDB", "MySQL" },
-    "Cloud"    : { "AWS", "Amplify", "DynamoDB" },
-    "Other"    : { "Git", "Figma", "Postman", "VS Code" }
-  };
-}
-```
 ---
 
 
@@ -118,9 +106,9 @@ class About extends Me {
 <div align="center">
 
 <!-- Main Stats -->
-<img src="https://github-readme-stats.vercel.app/api?username=wan-ilhami&theme=dark&hide_border=true&include_all_commits=false&count_private=true" height="180em" />
-<img src="https://nirzak-streak-stats.vercel.app/?user=wan-ilhami&theme=dark&hide_border=true" height="180em" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wan-ilhami&theme=dark&hide_border=true&include_all_commits=false&count_private=true&layout=compact" height="180em" />
+<img src="https://github-readme-stats.vercel.app/api?username=wan-ilhami&theme=dark&hide_border=true&include_all_commits=false&count_private=true" height="180" alt="GitHub stats" />
+<img src="https://nirzak-streak-stats.vercel.app/?user=wan-ilhami&theme=dark&hide_border=true" height="180" alt="GitHub streak stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wan-ilhami&theme=dark&hide_border=true&include_all_commits=false&count_private=true&layout=compact" height="180" alt="Top languages" />
 
 
 </div>

@@ -3,4 +3,7 @@
 projects: ## regenerate the README projects block from ~/dev-personal/projects.json (no-op when absent)
 	bun scripts/projects.ts
 
+check: ## validate README markers, local image references and img alt text
+	bun scripts/check.ts
+
 -include $(HOME)/dev-personal/common.mk

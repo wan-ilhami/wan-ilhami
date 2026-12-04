@@ -4,9 +4,9 @@ GitHub profile README repo for wan-ilhami. Static content only: no code, no buil
 
 ## Paths
 - `README.md` - the profile page (HTML + markdown, badges, About Me section).
-- `typing-banner.svg`, `dev-working_rounded.gif` - images used by the README.
+- `dev-working_rounded.gif` - header image used by the README.
 - `LICENSE`.
-- `scripts/projects.ts` - `make projects` regenerates the block between `<!-- projects:start/end -->` from `~/dev-personal/projects.json` (no-op if the file is missing). Local only, no CI.
+- `scripts/projects.ts` - `make projects` regenerates the block between `<!-- projects:start/end -->` (aborts if a marker is missing or duplicated) from `~/dev-personal/projects.json` (no-op if the file is missing). Local only, no CI.
 
 ## Commands
 Run `make` to list targets. `make projects` plus the shared ones from `~/dev-personal/common.mk`. There is no `make dev`, `make test` or `make verify`.
