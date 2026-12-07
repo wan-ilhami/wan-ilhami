@@ -1,14 +1,10 @@
 // make check: README markers are single and ordered, and local image references exist.
 import { existsSync, readFileSync } from 'node:fs'
+import { markerErrors } from './markers'
 
 const readme = readFileSync('README.md', 'utf8')
 const errors: string[] = []
-const count = (needle: string) => readme.split(needle).length - 1
-
-for (const m of ['<!-- projects:start -->', '<!-- projects:end -->']) {
-  if (count(m) !== 1) errors.push(`expected exactly one ${m}, found ${count(m)}`)
-}
-if (readme.indexOf('<!-- projects:start -->') > readme.indexOf('<!-- projects:end -->')) errors.push('projects markers out of order')
+errors.push(...markerErrors(readme))
 
 const refs = [...readme.matchAll(/<img[^>]*\ssrc="([^"]+)"/g)].map((m) => m[1])
 refs.push(...[...readme.matchAll(/!\[[^\]]*\]\(([^)\s]+)\)/g)].map((m) => m[1]))

@@ -3,6 +3,7 @@
 // Refuses to write unless README.md has exactly one start and one end marker, in order.
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { homedir } from 'node:os'
+import { END, markerErrors, START } from './markers'
 
 interface Project {
   name: string
@@ -12,16 +13,12 @@ interface Project {
   urls?: { prod?: string | null }
 }
 
-const START = '<!-- projects:start -->'
-const END = '<!-- projects:end -->'
 const SHOW = ['inviteje', 'resumeje', 'travelje', 'portfolio']
 
 function fail(msg: string): never {
   console.error(`projects: ${msg}; README.md not changed`)
   process.exit(1)
 }
-
-const count = (s: string, needle: string) => s.split(needle).length - 1
 
 const src = `${homedir()}/dev-personal/projects.json`
 if (!existsSync(src)) {
@@ -48,12 +45,10 @@ const rows = list
 if (rows.length === 0) fail('no live projects to list')
 
 const readme = readFileSync('README.md', 'utf8')
-if (count(readme, START) !== 1 || count(readme, END) !== 1) {
-  fail(`need exactly one ${START} and one ${END} in README.md`)
-}
+const markerProblems = markerErrors(readme)
+if (markerProblems.length) fail(markerProblems.join('; '))
 const a = readme.indexOf(START)
 const b = readme.indexOf(END)
-if (a > b) fail('end marker comes before start marker')
 
 const out = `${readme.slice(0, a)}${START}\n${rows.join('\n')}\n${END}${readme.slice(b + END.length)}`
 writeFileSync('README.md', out)
