@@ -34,8 +34,7 @@
 ### Frontend
 
 ![Next.js](https://img.shields.io/badge/next.js-%23000000.svg?style=flat&logo=nextdotjs&logoColor=white)  
-![React.js](https://img.shields.io/badge/react.js-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)  
-![React Native](https://img.shields.io/badge/react%20native-%2302569B.svg?style=flat&logo=react&logoColor=%2361DAFB)
+![React.js](https://img.shields.io/badge/react.js-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)
 
 </td>
 
@@ -43,7 +42,6 @@
 
 ### Backend
 
-![AWS SAM](https://img.shields.io/badge/AWS%20SAM-%23FF9900.svg?style=flat&logo=awslambda&logoColor=white)  
 ![Node.js](https://img.shields.io/badge/node.js-%23339933.svg?style=flat&logo=nodedotjs&logoColor=white)  
 ![Express.js](https://img.shields.io/badge/express.js-%23000000.svg?style=flat&logo=express&logoColor=white)
 
@@ -62,8 +60,7 @@
 
 ### Database
 
-![DynamoDB](https://img.shields.io/badge/DynamoDB-%23005C97.svg?style=flat&logo=amazondynamodb&logoColor=white)  
-![MongoDB](https://img.shields.io/badge/mongodb-%2347A248.svg?style=flat&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=flat&logo=postgresql&logoColor=white)
 
 </td>
 
@@ -71,8 +68,7 @@
 
 ### Tools & Platforms
 
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)  
-![Jest](https://img.shields.io/badge/jest-%23C21325.svg?style=flat&logo=jest&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)
 
 </td>
 </tr>
