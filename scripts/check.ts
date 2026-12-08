@@ -1,16 +1,33 @@
-// make check: README markers are single and ordered, and local image references exist.
+// make check: README markers are single and ordered, the projects block matches ~/dev-personal/projects.json
+// (run `make projects` when it drifts), and local image references exist.
 import { existsSync, readFileSync } from 'node:fs'
-import { markerErrors } from './markers'
+import { README, ROOT, projectRows } from './block'
+import { END, markerErrors, START } from './markers'
 
-const readme = readFileSync('README.md', 'utf8')
+const readme = readFileSync(README, 'utf8')
 const errors: string[] = []
-errors.push(...markerErrors(readme))
+const markerProblems = markerErrors(readme)
+errors.push(...markerProblems)
+
+if (markerProblems.length === 0) {
+  try {
+    const rows = projectRows()
+    if (rows) {
+      const actual = readme.slice(readme.indexOf(START) + START.length, readme.indexOf(END)).trim()
+      if (actual !== rows.join('\n')) errors.push('projects block differs from ~/dev-personal/projects.json: run make projects')
+    } else {
+      console.log('no projects.json: projects block not compared')
+    }
+  } catch (e) {
+    errors.push(`projects block not checked: ${(e as Error).message}`)
+  }
+}
 
 const refs = [...readme.matchAll(/<img[^>]*\ssrc="([^"]+)"/g)].map((m) => m[1])
 refs.push(...[...readme.matchAll(/!\[[^\]]*\]\(([^)\s]+)\)/g)].map((m) => m[1]))
 for (const r of refs) {
   if (/^(https?:)?\/\//.test(r)) continue
-  if (!existsSync(r.replace(/^\.\//, ''))) errors.push(`missing local image ${r}`)
+  if (!existsSync(`${ROOT}${r.replace(/^\.\//, '')}`)) errors.push(`missing local image ${r}`)
 }
 for (const m of readme.matchAll(/<img\b[^>]*>/g)) {
   if (!/\salt="/.test(m[0])) errors.push(`img without alt: ${m[0].slice(0, 60)}`)
