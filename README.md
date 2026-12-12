@@ -20,7 +20,7 @@
 ## 💫 About Me
 - 🚀 Building: a set of small web products, live above.<br>
 - 🤝 Open to: **Collaborating on fun web projects, creative ideas, or open-source adventures.**<br>
-- 🌱 Currently diving deeper into **React.js**, **Next.js**, and **AWS**.<br>
+- 🌱 Currently diving deeper into **React.js** and **Next.js**.<br>
 - 🎨 Fun fact: I can spend hours tweaking a single UI pixel… just to make it *feel* right 😄
 
 ---
@@ -51,7 +51,6 @@
 
 ### DevOps
 
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazonaws&logoColor=white)  
 ![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white)
 
 </td>
@@ -76,13 +75,8 @@
 
 ---
 
+## 🔭 What I'm Up To
 
-
-## 💫 What I'm Up To
-
-<br>
-
-- ✨ **Exploring Next.js & AWS Amplify**  
 - 🎨 **Building modern web apps with clean UI/UX**  
 - ⚛️ **Ask me about React, Node.js, or Cloud Development**  
 - 🌙 **I debug best after midnight**
@@ -103,7 +97,6 @@
 
 <!-- Main Stats -->
 <img src="https://github-readme-stats.vercel.app/api?username=wan-ilhami&theme=dark&hide_border=true&include_all_commits=false&count_private=true" height="180" alt="GitHub stats" />
-<img src="https://nirzak-streak-stats.vercel.app/?user=wan-ilhami&theme=dark&hide_border=true" height="180" alt="GitHub streak stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wan-ilhami&theme=dark&hide_border=true&include_all_commits=false&count_private=true&layout=compact" height="180" alt="Top languages" />
 
 

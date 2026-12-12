@@ -28,9 +28,12 @@ export function projectRows(): string[] | null {
   const data = JSON.parse(readFileSync(SOURCE, 'utf8'))
   const list: unknown = Array.isArray(data) ? data : data?.projects
   if (!Array.isArray(list)) throw new Error('projects.json has no project list')
-  const rows = list
+  const shown = list
     .filter(isProject)
     .filter((p) => SHOW.includes(p.name) && p.status === 'live' && typeof p.urls?.prod === 'string' && p.urls.prod)
+  const missing = SHOW.filter((n) => !shown.some((p) => p.name === n))
+  if (missing.length) throw new Error(`not live with a prod URL in projects.json: ${missing.join(', ')}`)
+  const rows = shown
     .map((p) => {
       const prod = p.urls?.prod as string
       const repo = p.public_repo ? ` · [source](https://github.com/${p.public_repo})` : ''
