@@ -20,7 +20,7 @@
 ## 💫 About Me
 - 🚀 Building: a set of small web products, live above.<br>
 - 🤝 Open to: **Collaborating on fun web projects, creative ideas, or open-source adventures.**<br>
-- 🌱 Currently diving deeper into **React.js** and **Next.js**.<br>
+- 🌱 Currently focused on **Next.js** and **Node/Express**, **.NET** (assetsje), **Electron** (posytemje) and **PostgreSQL**.<br>
 - 🎨 Fun fact: I can spend hours tweaking a single UI pixel… just to make it *feel* right 😄
 
 ---
@@ -43,7 +43,9 @@
 ### Backend
 
 ![Node.js](https://img.shields.io/badge/node.js-%23339933.svg?style=flat&logo=nodedotjs&logoColor=white)  
-![Express.js](https://img.shields.io/badge/express.js-%23000000.svg?style=flat&logo=express&logoColor=white)
+![Express.js](https://img.shields.io/badge/express.js-%23000000.svg?style=flat&logo=express&logoColor=white)  
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)  
+![Electron](https://img.shields.io/badge/electron-47848F?style=flat&logo=electron&logoColor=white)
 
 </td>
 
@@ -84,7 +86,7 @@
 <br>
 <div align="center">
 
-⭐ *Turning caffeine into clean code since day one.*
+⭐ *Turning caffeine into clean code.*
 
 </div>
 
