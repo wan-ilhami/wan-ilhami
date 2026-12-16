@@ -98,8 +98,14 @@
 <div align="center">
 
 <!-- Main Stats -->
-<img src="https://github-readme-stats.vercel.app/api?username=wan-ilhami&theme=dark&hide_border=true&include_all_commits=false&count_private=true" height="180" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wan-ilhami&theme=dark&hide_border=true&include_all_commits=false&count_private=true&layout=compact" height="180" alt="Top languages" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=wan-ilhami&hide_border=true&include_all_commits=false&count_private=true&theme=dark">
+  <img src="https://github-readme-stats.vercel.app/api?username=wan-ilhami&hide_border=true&include_all_commits=false&count_private=true&theme=default" height="180" alt="GitHub stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=wan-ilhami&hide_border=true&include_all_commits=false&count_private=true&layout=compact&theme=dark">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wan-ilhami&hide_border=true&include_all_commits=false&count_private=true&layout=compact&theme=default" height="180" alt="Top languages" />
+</picture>
 
 
 </div>
