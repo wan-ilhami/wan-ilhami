@@ -9,10 +9,10 @@
 ## 🚀 Projects
 
 <!-- projects:start -->
-- **inviteje** — Wedding and event invitations with RSVP and photos. [inviteje.vercel.app](https://inviteje.vercel.app) · [source](https://github.com/wan-ilhami/inviteje-public)
-- **resumeje** — Resume builder with AI cover letters. [www.resumeje.my](https://www.resumeje.my) · [source](https://github.com/wan-ilhami/resumeje-public)
-- **portfolio** — Personal portfolio, blog and guestbook. [www.wanilhamis.my](https://www.wanilhamis.my)
-- **travelje** — Trip planner. [travelje.vercel.app](https://travelje.vercel.app) · [source](https://github.com/wan-ilhami/travelje-public)
+- **inviteje** — Wedding and event invitations with RSVP and photos. [inviteje.wanilhami.com](https://inviteje.wanilhami.com) · [source](https://github.com/wan-ilhami/inviteje-public)
+- **resumeje** — Resume builder with AI cover letters. [resumeje.wanilhami.com](https://resumeje.wanilhami.com) · [source](https://github.com/wan-ilhami/resumeje-public)
+- **portfolio** — Personal portfolio, blog and guestbook. [www.wanilhami.com](https://www.wanilhami.com)
+- **travelje** — Trip planner. [travelje.wanilhami.com](https://travelje.wanilhami.com) · [source](https://github.com/wan-ilhami/travelje-public)
 <!-- projects:end -->
 
 ---
