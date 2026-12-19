@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+# Secret scan on staged files (installed from ~/dev-personal/bin/hooks/secret-scan.sh, see docs/runbooks/new-project.md)
+# No package.json here, so husky is not installed: enable once with `git config core.hooksPath .husky`.
+[ -x "$HOME/dev-personal/bin/hooks/secret-scan.sh" ] && "$HOME/dev-personal/bin/hooks/secret-scan.sh"
