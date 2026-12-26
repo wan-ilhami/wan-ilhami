@@ -24,7 +24,7 @@ if (markerProblems.length === 0) {
 }
 
 const refs = [...readme.matchAll(/<img[^>]*\ssrc=(?:"([^"]+)"|'([^']+)'|([^\s"'>]+))/g)].map((m) => m[1] ?? m[2] ?? m[3])
-refs.push(...[...readme.matchAll(/!\[[^\]]*\]\(([^)\s]+)\)/g)].map((m) => m[1]))
+refs.push(...[...readme.matchAll(/!\[[^\]]*\]\(\s*([^)\s]+)(?:\s+(?:"[^"]*"|'[^']*'|\([^)]*\)))?\s*\)/g)].map((m) => m[1]))
 for (const r of refs) {
   if (/^(https?:)?\/\//.test(r)) continue
   if (!existsSync(`${ROOT}${r.replace(/^\.\//, '')}`)) errors.push(`missing local image ${r}`)
