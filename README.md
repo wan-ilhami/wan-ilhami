@@ -1,7 +1,7 @@
 <div align="center" width="50%"> 
   <img src="./dev-working_rounded.gif" alt="Workspace" width="50%"/>  
 
-  [![LinkedIn Badge](https://img.shields.io/badge/Wan%20Ilhami-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/wan-ilhami-43515a184/)
+  [![LinkedIn Badge](https://img.shields.io/badge/Wan%20Ilhami-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/wanilhami/)
 </div>
 
 ---
